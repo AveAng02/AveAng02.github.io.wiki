@@ -15,6 +15,12 @@
 * [Writing a C Compiler(the book)](https://nostarch.com/writing-c-compiler)
 
 
+
+## Hardware Aware Compilers
+
+
+
+
 ## Math Library
 
 
@@ -22,12 +28,12 @@
 ## Operating System
 
 
+
 ## Neural Networks from scratch
 
 
+
 ## Something Quantum Something
-
-
 
 
 
