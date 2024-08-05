@@ -1,16 +1,22 @@
 ## Ray tracer
+[Ray Tracing in One Weekend series of books](https://raytracing.github.io/)
 
 
 ## Physics Engine
+[Physics based simulation](https://phys-sim-book.github.io/)
 
 
 ## Finite Element Analyzer
 
 
 ## C Compiler
+* [A Compiler Writing Journey](https://github.com/DoctorWkt/acwj?tab=readme-ov-file)
+* [Writing a C Compiler, Part 1](https://norasandler.com/2017/11/29/Write-a-Compiler.html)
+* [Writing a C Compiler(the book)](https://nostarch.com/writing-c-compiler)
 
 
 ## Math Library
+
 
 
 ## Operating System
@@ -20,7 +26,6 @@
 
 
 ## Something Quantum Something
-
 
 
 
