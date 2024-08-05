@@ -1,5 +1,7 @@
 ## Ray tracer
-[Ray Tracing in One Weekend series of books](https://raytracing.github.io/)
+* [Ray Tracing in One Weekend series of books](https://raytracing.github.io/)
+* [PBRT](https://pbr-book.org/)
+* [PBRT code](https://github.com/mmp/pbrt-v3)
 
 
 ## Physics Engine
