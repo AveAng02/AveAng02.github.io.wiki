@@ -35,6 +35,7 @@
 
 ## Driver Development
   #### Linux
+  * [Driver Development Part 1: Introduction to Drivers](https://www.codeproject.com/Articles/9504/Driver-Development-Part-1-Introduction-to-Drivers)
   * [How Do Linux Kernel Drivers Work? - Learning Resource](https://www.youtube.com/watch?v=juGNPLdjLH4)
   * [Writing an I2C Driver](https://github.com/ftctechnh/ftc_app/wiki/Writing-an-I2C-Driver)
   * [Linux Device Drivers, Third Edition](https://lwn.net/Kernel/LDD3/)
