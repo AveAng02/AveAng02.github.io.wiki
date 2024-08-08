@@ -34,6 +34,8 @@
 
 
 ## Driver Development
+  * [Linux Drivers](https://sysplay.github.io/books/LinuxDrivers/book/index.html)
+
   #### Linux
   * [How Do Linux Kernel Drivers Work? - Learning Resource](https://www.youtube.com/watch?v=juGNPLdjLH4)
   * [Writing an I2C Driver](https://github.com/ftctechnh/ftc_app/wiki/Writing-an-I2C-Driver)
