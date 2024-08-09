@@ -5,10 +5,15 @@
 
 
 ## Physics Engine
-[Physics based simulation](https://phys-sim-book.github.io/)
+* [Physics based simulation](https://phys-sim-book.github.io/)
 
 
 ## Finite Element Analyzer
+
+
+
+## Hardware Emulators
+* [NES Emulator From Scratch](https://www.youtube.com/playlist?list=PLrOv9FMX8xJHqMvSGB_9G9nZZ_4IgteYf)
 
 
 ## Compiler Development
