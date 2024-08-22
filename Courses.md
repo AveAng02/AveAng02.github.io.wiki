@@ -1,0 +1,1 @@
+#### [CS348I: Computer Graphics in the Era of AI](http://cs348i.stanford.edu/)
