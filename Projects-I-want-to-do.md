@@ -4,6 +4,12 @@
 * [PBRT code](https://github.com/mmp/pbrt-v3)
 
 
+## Network Programming
+* [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/html/split/)
+* [The WebSocket API](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)
+* [WSServer a C WebSocket Server](https://github.com/mortzdk/Websocket)
+
+
 ## Physics Engine
 * [Physics based simulation](https://phys-sim-book.github.io/)
 
