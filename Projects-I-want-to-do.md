@@ -5,7 +5,7 @@
 
 
 ## Embedded Systems
-* Arduino
+* Programming Microchip ICs(Arduino) in C
   * [AVRDude github](https://github.com/avrdudes/avrdude)
   * [AVRDude](https://www.nongnu.org/avrdude)
 
