@@ -4,6 +4,12 @@
 * [PBRT code](https://github.com/mmp/pbrt-v3)
 
 
+## Embedded Systems
+* Arduino
+  * [AVRDude github](https://github.com/avrdudes/avrdude)
+  * [AVRDude](https://www.nongnu.org/avrdude)
+
+
 ## Network Programming
 * [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/html/split/)
 * [The WebSocket API](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)
