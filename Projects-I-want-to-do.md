@@ -9,6 +9,8 @@
   * [AVRDude github](https://github.com/avrdudes/avrdude)
   * [AVRDude](https://www.nongnu.org/avrdude)
 
+## Firmware Development
+* [esp32 docs](https://docs.espressif.com/projects/esp-idf/en/v4.4/esp32s3/index.html)
 
 ## Network Programming
 * [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/html/split/)
