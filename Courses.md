@@ -10,6 +10,7 @@
 * [CS355 Syllabus & Progress (26 lectures)](https://www.cs.emory.edu/~cheung/Courses/355/Syllabus/syl.html)
 * [Supplementary Material for Lectures](https://github.com/cuda-mode/lectures)
 
-
+## C++
+* [learncpp](https://www.learncpp.com/)
 
 
