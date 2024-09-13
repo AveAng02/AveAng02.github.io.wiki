@@ -1,1 +1,5 @@
 #### [CS348I: Computer Graphics in the Era of AI](http://cs348i.stanford.edu/)
+
+#### [Intro to Parallel Programming](https://www.youtube.com/playlist?list=PLAwxTw4SYaPnFKojVQrmyOGFCqHTxfdv2)
+
+#### [Intel OpenMP Tutorial](https://www.youtube.com/playlist?list=PLLbPZJxtMs4ZHSamRRYCtvowRS0qIwC-I)
