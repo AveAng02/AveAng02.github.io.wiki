@@ -1,11 +1,15 @@
-#### [CS348I: Computer Graphics in the Era of AI](http://cs348i.stanford.edu/)
+## Graphics
+* [CS348I: Computer Graphics in the Era of AI](http://cs348i.stanford.edu/)
 
-#### [Intro to Parallel Programming](https://www.youtube.com/playlist?list=PLAwxTw4SYaPnFKojVQrmyOGFCqHTxfdv2)
+## Multi-threading
+* [Intel OpenMP Tutorial](https://www.youtube.com/playlist?list=PLLbPZJxtMs4ZHSamRRYCtvowRS0qIwC-I)
 
-#### [Intel OpenMP Tutorial](https://www.youtube.com/playlist?list=PLLbPZJxtMs4ZHSamRRYCtvowRS0qIwC-I)
+## GPGPU
+* [Intro to Parallel Programming](https://www.youtube.com/playlist?list=PLAwxTw4SYaPnFKojVQrmyOGFCqHTxfdv2)
+* [gtc2017-numba](https://github.com/ContinuumIO/gtc2017-numba)
+* [CS355 Syllabus & Progress (26 lectures)](https://www.cs.emory.edu/~cheung/Courses/355/Syllabus/syl.html)
+* [Supplementary Material for Lectures](https://github.com/cuda-mode/lectures)
 
-#### [gtc2017-numba](https://github.com/ContinuumIO/gtc2017-numba)
 
-#### [CS355 Syllabus & Progress (26 lectures)](https://www.cs.emory.edu/~cheung/Courses/355/Syllabus/syl.html)
 
-#### [Supplementary Material for Lectures](https://github.com/cuda-mode/lectures)
+
