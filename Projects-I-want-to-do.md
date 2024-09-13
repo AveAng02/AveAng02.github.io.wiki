@@ -3,6 +3,12 @@
 * [PBRT](https://pbr-book.org/)
 * [PBRT code](https://github.com/mmp/pbrt-v3)
 
+* Raytracer on different architectures
+  * On Raspberry Pi(ARMv8)
+    * [simpletrace](https://github.com/daddycoder0/simpletrace)
+    * [Visionaray](https://github.com/szellmann/visionaray)
+  * On VisionFive2 (RISC-V)
+
 
 ## Embedded Systems
 * Programming Microchip ICs(Arduino) in C
