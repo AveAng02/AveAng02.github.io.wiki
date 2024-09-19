@@ -34,7 +34,8 @@
 
 ## Hardware Emulators
 * [NES Emulator From Scratch](https://www.youtube.com/playlist?list=PLrOv9FMX8xJHqMvSGB_9G9nZZ_4IgteYf)
-* [RISC-V emulatorin Rust](https://book.rvemu.app)
+* [RISC-V emulator in Rust](https://book.rvemu.app)
+* [RISC-V emulator in C](https://fmash16.github.io/content/posts/riscv-emulator-in-c.html)
 
 
 ## Compiler Development
