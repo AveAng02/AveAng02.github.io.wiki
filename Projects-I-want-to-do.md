@@ -9,6 +9,8 @@
     * [Visionaray](https://github.com/szellmann/visionaray)
   * On VisionFive2 (RISC-V)
 
+## Neural Processing Units
+* [Neuromorphic Computing Guide](https://github.com/mikeroyal/Neuromorphic-Computing-Guide)
 
 ## Embedded Systems
 * Programming Microchip ICs(Arduino) in C
