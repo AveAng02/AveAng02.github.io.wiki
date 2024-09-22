@@ -1,3 +1,6 @@
+## Computer Architecture
+[Spring 2015 -- Computer Architecture Lectures -- Carnegie Mellon](https://www.youtube.com/playlist?list=PL5PHm2jkkXmi5CxxI7b3JCL1TWybTDtKq)
+
 ## Graphics
 * [CS348I: Computer Graphics in the Era of AI](http://cs348i.stanford.edu/)
 
