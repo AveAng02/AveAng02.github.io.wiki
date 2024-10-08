@@ -1,3 +1,6 @@
+## Linux
+[Linux Device Drivers Development Course for Beginners](https://www.youtube.com/watch?v=iSiyDHobXHA)
+
 ## Computer Architecture
 [Spring 2015 -- Computer Architecture Lectures -- Carnegie Mellon](https://www.youtube.com/playlist?list=PL5PHm2jkkXmi5CxxI7b3JCL1TWybTDtKq)
 
