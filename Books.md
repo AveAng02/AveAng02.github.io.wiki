@@ -7,3 +7,6 @@
 * [Vulkan manual page](https://registry.khronos.org/vulkan/specs/1.3-extensions/man/html/)
 * [Vulkan Specification](https://registry.khronos.org/vulkan/specs/1.3-extensions/html/vkspec.html#VkApplicationInfo)
 * [Vulkan Tutorial](https://vulkan-tutorial.com/Introduction)
+
+# Physics simulation
+* [The Material Point Method for Simulating Continuum Materials](https://www.math.ucla.edu/~cffjiang/research/mpmcourse/mpmcourse.pdf)
