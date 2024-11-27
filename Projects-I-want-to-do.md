@@ -28,10 +28,7 @@
 
 ## Physics Engine
 * [Physics based simulation](https://phys-sim-book.github.io/)
-
-
-## Finite Element Analyzer
-
+* [The Material Point Method for Simulating Continuum Materials](https://www.math.ucla.edu/~cffjiang/research/mpmcourse/mpmcourse.pdf)
 
 
 ## Hardware Emulators
