@@ -27,3 +27,5 @@
 
 ## Photogrammetry 
 * [Photogrammetry](https://www.photogrammetry.com)
+* https://github.com/awesome-photogrammetry/awesome-photogrammetry?tab=readme-ov-file#courses-and-tutorials
+* https://www.youtube.com/playlist?list=PLgnQpQtFTOGRsi5vzy9PiQpNWHjq-bKN1
